@@ -1,0 +1,9 @@
+title: DutyLens
+description: Offline Travel Price Scanner & Tax-Free Refund Tracker (iOS / watchOS)
+theme: jekyll-theme-minimal
+lang: ja
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
