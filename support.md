@@ -4,6 +4,8 @@
 
 **お問い合わせ / Contact:** [k46539614@gmail.com](mailto:k46539614@gmail.com)
 
+**App Store:** [Download DutyLens (iOS / Apple Watch)](https://apps.apple.com/app/id6849881252)
+
 ---
 
 <a id="ja"></a>

@@ -2,6 +2,8 @@
 
 **Language:** [日本語](#ja) | [English](#en) | [繁體中文](#zh-hant) | [한국어](#ko)
 
+**App Store:** [Download on the App Store / App Store でダウンロード](https://apps.apple.com/app/id6849881252)
+
 - [プライバシーポリシー / Privacy Policy](./privacy.md)
 - [サポート・FAQ / Support](./support.md)
 - [利用規約・免責事項 / Terms](./terms.md)
@@ -53,6 +55,7 @@ DutyLens は、100% 端末内動作・アカウント不要・広告ゼロ・ト
 
 ### 動作環境・プライバシー
 
+- ダウンロード：[App Store で入手](https://apps.apple.com/app/id6849881252)
 - 対応OS：iOS 18 以降（iPhone / iPad）、watchOS 11 以降（Apple Watch）
 - アカウント登録ゼロ・広告ゼロ・パスポート番号／クレジットカード番号の不取得
 - お問い合わせ：[k46539614@gmail.com](mailto:k46539614@gmail.com)
@@ -86,6 +89,7 @@ DutyLens is a 100% on-device, zero-account, ad-free travel price scanner, tax-fr
 | Camera & photo OCR scans | 5 / day | **Unlimited** |
 | Saved tax-free receipts | Up to 2 | **Unlimited** |
 
+- Download: [Get DutyLens on the App Store](https://apps.apple.com/app/id6849881252)
 - Compatibility: iOS 18+ (iPhone & iPad), watchOS 11+ (Apple Watch)
 - Contact: [k46539614@gmail.com](mailto:k46539614@gmail.com)
 
@@ -116,6 +120,7 @@ DutyLens 採 100% 裝置端離線架構，免註冊帳號、零廣告、零追�
 | 相機與相簿 OCR 掃描 | 每日 5 次 | **無限** |
 | 退稅收據儲存 | 最多 2 張 | **無限** |
 
+- 下載：[前往 App Store 下載 DutyLens](https://apps.apple.com/app/id6849881252)
 - 聯絡信箱：[k46539614@gmail.com](mailto:k46539614@gmail.com)
 
 ---
@@ -145,6 +150,7 @@ DutyLens는 100% 기기 내 오프라인으로 동작하며 회원가입·광고
 | 카메라·사진 OCR 스캔 | 일 5회 | **무제한** |
 | 면세 영수증 저장 | 최대 2건 | **무제한** |
 
+- 다운로드: [App Store에서 DutyLens 받기](https://apps.apple.com/app/id6849881252)
 - 문의: [k46539614@gmail.com](mailto:k46539614@gmail.com)
 
 ---
